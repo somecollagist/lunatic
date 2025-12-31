@@ -1,0 +1,8 @@
+[package]
+name = "loony"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lunatic = { path = "../lunatic" }
+paste = "1.0.15"
